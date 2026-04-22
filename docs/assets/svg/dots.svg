@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Dot pattern">
+  <defs>
+    <pattern id="dotPattern" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#111" />
+    </pattern>
+  </defs>
+  <rect width="200" height="200" fill="url(#dotPattern)" />
+</svg>

@@ -1,0 +1,20 @@
+# Jekyll build artifacts
+docs/_site/
+docs/.jekyll-cache/
+docs/.jekyll-metadata
+docs/vendor/
+docs/Gemfile.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+docs/_site/
+docs/.jekyll-cache/
+docs/.jekyll-metadata
+docs/vendor/
+docs/Gemfile.lock
+
+.DS_Store
+Thumbs.db
