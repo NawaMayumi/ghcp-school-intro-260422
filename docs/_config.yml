@@ -1,0 +1,51 @@
+title: 神山まるごと高専 紹介サイト
+description: 白黒・円モチーフでまとめた神山まるごと高専の紹介サイト。
+baseurl: /ghcp-school-intro-260422
+url: https://nawamayumi.github.io
+lang: ja
+
+permalink: pretty
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - .bundle
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+      source_url: https://kamiyama.ac.jp/
+title: 神山まるごと高専 紹介
+description: 徳島県神山町にある私立高等専門学校「神山まるごと高専」の非公式紹介サイト。
+lang: ja
+baseurl: "/ghcp-school-intro-260422"
+url: "https://nawamayumi.github.io"
+
+permalink: pretty
+markdown: kramdown
+highlighter: rouge
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+# 本サイトは公式サイト(https://kamiyama.ac.jp/)の公開情報をもとに再構成した非公式紹介です。

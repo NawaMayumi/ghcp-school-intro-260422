@@ -1,0 +1,29 @@
+---
+layout: default
+---
+
+<section class="hero">
+  <div class="container hero__grid">
+    <div class="js-animate">
+      <p class="hero__eyebrow"><span class="circle-badge" aria-hidden="true"></span>神山まるごと高専</p>
+      <h1 class="hero__title">
+        テクノロジー × デザイン × <em>起業家精神</em>
+      </h1>
+      <p class="hero__lead">
+        徳島・神山の地で、ものづくりの力で人間の未来を変える学校。<br />
+        5年間かけて、技術・表現・事業を横断する学びを積み重ねます。
+      </p>
+      <div class="hero__cta">
+        <a class="btn-pill btn-pill--solid" href="{{ '/about/' | relative_url }}">学校を知る</a>
+        <a class="btn-pill" href="{{ '/admissions/' | relative_url }}">入試情報</a>
+      </div>
+    </div>
+
+    <div class="hero__visual js-animate" aria-hidden="true">
+      <img src="{{ '/assets/svg/ring-lg.svg' | relative_url }}" alt="" />
+      <img class="hero__dots" src="{{ '/assets/svg/dots.svg' | relative_url }}" alt="" />
+    </div>
+  </div>
+</section>
+
+{{ content }}

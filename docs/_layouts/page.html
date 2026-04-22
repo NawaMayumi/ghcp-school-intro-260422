@@ -1,0 +1,21 @@
+---
+layout: default
+---
+
+<article class="container">
+  <header class="page-head js-animate">
+    <p class="hero__eyebrow"><span class="circle-badge" aria-hidden="true"></span>{{ page.eyebrow | default: page.title }}</p>
+    <h1>{{ page.heading | default: page.title }}</h1>
+    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+  </header>
+
+  {{ content }}
+
+  <p class="page-source">
+    出典:
+    <a href="{{ page.source_url | default: site.url }}" rel="noopener noreferrer" target="_blank">
+      {{ page.source_url | default: 'https://kamiyama.ac.jp/' }}
+    </a>
+    の公開情報を要約しています。最新情報は公式サイトをご確認ください。
+  </p>
+</article>

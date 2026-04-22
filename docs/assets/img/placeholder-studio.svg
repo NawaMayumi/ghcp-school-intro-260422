@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Studio placeholder">
+  <circle cx="100" cy="100" r="99" fill="#f5f5f5" stroke="#111" />
+  <text x="100" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" fill="#111" font-weight="700">STUDIO</text>
+</svg>

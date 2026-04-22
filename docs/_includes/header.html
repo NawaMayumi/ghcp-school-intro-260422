@@ -1,0 +1,29 @@
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-logo" href="{{ '/' | relative_url }}">
+      <span class="site-logo__mark" aria-hidden="true"></span>
+      <span>神山まるごと高専</span>
+    </a>
+
+    <button
+      class="nav-toggle"
+      type="button"
+      aria-controls="site-nav"
+      aria-expanded="false"
+      aria-label="メニューを開閉"
+    >
+      <span class="nav-toggle__bars" aria-hidden="true"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="サイトナビゲーション">
+      {%- assign current = page.url -%}
+      {%- for item in site.data.nav -%}
+        {%- assign item_url = item.url | relative_url -%}
+        <a
+          href="{{ item_url }}"
+          {% if page.url == item.url %}aria-current="page"{% endif %}
+        >{{ item.label }}</a>
+      {%- endfor -%}
+    </nav>
+  </div>
+</header>
